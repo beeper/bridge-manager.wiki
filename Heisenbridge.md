@@ -1,5 +1,3 @@
-# Quick start to run Heisenbridge with Beeper
-
 Run the following commands to generate a compatible registration file for Heisenbridge:
 ```sh
 bbctl bridge register -o heisenbridge.yaml irc
