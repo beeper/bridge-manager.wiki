@@ -1,6 +1,6 @@
 1. Install bbctl and log in as described in the readme (https://github.com/beeper/bridge-manager)
-2. Run the bridge with `bbctl run sh-irc` (you can use a different name than `sh-irc` too)
-3. The management room should pop up automatically.
+2. Run the bridge with `bbctl run sh-irc`. You can use a different name than `sh-irc` too, but it must start with `sh-`, and it should contain `irc` or `heisenbridge` (if it doesn't, it'll prompt you to choose the bridge type)
+3. The management room should pop up automatically
 
 To get started in the management room, send the following messages:
 
