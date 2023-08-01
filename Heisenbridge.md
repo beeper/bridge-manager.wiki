@@ -1,17 +1,13 @@
-Install latest Heisenbridge in virtualenv (Python 3.8+ required):
-```sh
-mkdir heisenbridge
-cd heisenbridge
-virtualenv venv
-source venv/bin/activate
-pip install heisenbridge
-```
+1. Install bbctl and log in as described in the readme (https://github.com/beeper/bridge-manager)
+2. Run the bridge with `bbctl run sh-irc` (you can use a different name than `sh-irc` too)
+3. The management room should pop up automatically.
 
-Generate the config/registration file for Heisenbridge:
-```sh
-bbctl config -o heisenbridge.yaml sh-irc
-```
+To get started in the management room, send the following messages:
 
-This also prints the command to start heisenbridge. Simply execute it to start the bridge, and you should get an invite from Heisenbridge in your Beeper client! If you don't get it or you lose it you can always get back with `/msg @ircbot:beeper.local`.
+1. `ADDNETWORK libera`
+2. `ADDSERVER libera irc.libera.chat 6697 --tls`
+3. `OPEN libera` - this will create a new libera-specific management room
+4. In the libera management room, run `NICK yourname`, then `CONNECT`
+5. You should now be connected to libera.chat. You can join channels using `JOIN #channel`
 
 Happy chatting!
