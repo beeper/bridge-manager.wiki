@@ -2,6 +2,7 @@
 2. Install Python 3 using your OS package manager. You also need the stdlib `venv` module, which may or may not be included in the base python package (depends on your OS).
    * On Debian-based distros, `sudo apt install python3 python3-venv`
 3. Run the bridge with `bbctl run sh-irc`. You can use a different name than `sh-irc` too, but it must start with `sh-`, and it should contain `irc` or `heisenbridge` (if it doesn't, it'll prompt you to choose the bridge type)
+   * `bbctl run` currently runs the bridge in foreground, so you should leave it running in tmux or something similar. A background service mode will be added in the future.
 4. The management room should pop up automatically
 
 To get started in the management room, send the following messages:
