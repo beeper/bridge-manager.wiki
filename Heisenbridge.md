@@ -1,3 +1,5 @@
+[Heisenbridge](https://github.com/hifi/heisenbridge) is a bouncer-style Matrix-IRC bridge.
+
 1. Install bbctl and log in as described in the readme (https://github.com/beeper/bridge-manager)
 2. Install Python 3 using your OS package manager. You also need the stdlib `venv` module, which may or may not be included in the base python package (depends on your OS).
    * On Debian-based distros, `sudo apt install python3 python3-venv`
